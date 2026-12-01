@@ -33,6 +33,9 @@ class LLMClient:
             self.model = self.model or os.getenv("OPENAI_MODEL", "gpt-4o-mini")
             self.api_key = self.api_key or os.getenv("OPENAI_API_KEY")
             self.base_url = self.base_url or os.getenv("OPENAI_BASE_URL")
+
+if self.model.startswith("gemini-"):
+    self.base_url = "https://generativelanguage.googleapis.com/v1beta/openai/"
         else:
             raise ValueError(f"Unknown provider: {self.provider}")
 
