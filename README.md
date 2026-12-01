@@ -7,6 +7,7 @@
 
 An AI-powered, end-to-end data analytics platform that integrates automated data preparation, natural language querying, interactive visualization, machine learning and intelligent reporting into a unified analytics workspace.
 
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
@@ -15,9 +16,31 @@ An AI-powered, end-to-end data analytics platform that integrates automated data
 ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
 ![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-025E8C?style=for-the-badge)
+![Gemini](https://img.shields.io/badge/Google-Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![Streamlit Cloud](https://img.shields.io/badge/Deployed-Streamlit_Cloud-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+
 
 ![Status](https://img.shields.io/badge/Status-Developed-success?style=flat-square)
 ![AI](https://img.shields.io/badge/AI-LLM%20Powered-blueviolet?style=flat-square)
+
+## 🌐 Live Application
+
+InsightForge is deployed on Streamlit Community Cloud
+and can be accessed directly through a web browser.
+
+🔗 **Live Demo:** [Launch InsightForge](https://insightforge-ai-platform.streamlit.app)
+
+### Deployment Details
+
+- **Hosting:** Streamlit Community Cloud
+- **Cloud AI:** Google Gemini API
+- **Local AI:** Ollama (Qwen 2.5 Coder 7B)
+- **Version Control:** GitHub
+- **Deployment Status:** Live
+
+> AI Assistant access requires a configured API key.
+> API usage is subject to provider availability and quota limits.
+
 
 **Explore • Clean • Analyze • Visualize • Predict • Report**
 
@@ -615,6 +638,8 @@ InsightForge extends the general AI-assisted analytics concept through its own i
 The project also acknowledges the open-source technologies and libraries that enable modern data analytics and artificial intelligence.
 
 ---
+
+https://insightforge-ai-platform.streamlit.app/?utm_source=chatgpt.com
 
 ## 🔗 Connect With Me
 
