@@ -18,17 +18,20 @@ An AI-powered, end-to-end data analytics platform that integrates automated data
 ![SQL](https://img.shields.io/badge/SQL-025E8C?style=for-the-badge)
 ![Gemini](https://img.shields.io/badge/Google-Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white)
 ![Streamlit Cloud](https://img.shields.io/badge/Deployed-Streamlit_Cloud-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+## 🚀 Live Demo
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-InsightForge%20AI-00C853?style=for-the-badge&logo=render&logoColor=white)](https://insightforge-ai-analyst.onrender.com)
+
+🌐 [Launch InsightForge AI](https://insightforge-ai-analyst.onrender.com)
+
+🔗 [Alternative Streamlit Demo](https://insightforge-ai-platform.streamlit.app/)
+
+> The free server may take a minute to wake up after inactivity.
+> The public demo includes five built-in data questions. Free-form AI chat is currently disabled.
 
 ![Status](https://img.shields.io/badge/Status-Developed-success?style=flat-square)
 ![AI](https://img.shields.io/badge/AI-LLM%20Powered-blueviolet?style=flat-square)
 
-## 🌐 Live Application
-
-InsightForge is deployed on Streamlit Community Cloud
-and can be accessed directly through a web browser.
-
-🔗 **Live Demo:** [Launch InsightForge](https://insightforge-ai-platform.streamlit.app)
 
 ### Deployment Details
 
